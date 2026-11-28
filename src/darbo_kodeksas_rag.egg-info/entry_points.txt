@@ -1,0 +1,2 @@
+[console_scripts]
+darbo-rag = darbo_rag.cli:main
