@@ -1,0 +1,23 @@
+{
+  "top_k": 5,
+  "question_count": 12,
+  "answerable_question_count": 10,
+  "unanswerable_question_count": 2,
+  "metric_unit": "unique_articles",
+  "methods": {
+    "semantic": {
+      "precision_at_k": 0.22,
+      "recall_at_k": 0.8333333333333334,
+      "mrr_at_k": 0.6833333333333333,
+      "hit_at_k": 1.0,
+      "n_labeled_answerable_questions": 10
+    },
+    "hybrid": {
+      "precision_at_k": 0.22,
+      "recall_at_k": 0.8333333333333334,
+      "mrr_at_k": 0.8833333333333333,
+      "hit_at_k": 1.0,
+      "n_labeled_answerable_questions": 10
+    }
+  }
+}
