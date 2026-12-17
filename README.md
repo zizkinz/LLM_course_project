@@ -1,3 +1,8 @@
+
+***Aivaras Varkalis and Maksim Čižov***
+
+***Data Science Masters Study Program***
+
 # Lithuanian Labour Code RAG assistant
 
 A small, reproducible Retrieval-Augmented Generation (RAG) project for asking questions about the **Lietuvos Respublikos darbo kodeksas**.
