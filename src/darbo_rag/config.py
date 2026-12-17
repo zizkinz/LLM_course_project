@@ -16,6 +16,9 @@ class Settings:
     project_root: Path = PROJECT_ROOT
     raw_dir: Path = PROJECT_ROOT / "data" / "raw"
     processed_dir: Path = PROJECT_ROOT / "data" / "processed"
+    raw_editions_dir: Path = PROJECT_ROOT / "data" / "raw" / "editions"
+    processed_editions_dir: Path = PROJECT_ROOT / "data" / "processed" / "editions"
+    editions_registry_path: Path = PROJECT_ROOT / "data" / "editions.json"
     default_pdf: Path = PROJECT_ROOT / "data" / "raw" / "darbo_kodeksas.pdf"
     chunks_path: Path = PROJECT_ROOT / "data" / "processed" / "chunks.jsonl"
     embeddings_path: Path = PROJECT_ROOT / "data" / "processed" / "embeddings.npy"
